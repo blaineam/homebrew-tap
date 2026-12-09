@@ -1,6 +1,6 @@
 cask "blip" do
-  version "2.0.13"
-  sha256 "ecf106b2cb627e19f68cc3f768372dc359186c21e5493ff0bd48cdacdae329ff"
+  version "2.0.14"
+  sha256 "f7c80f65ad31b17ed0f66fc67d05f22b3785fec07ff3c5cfa392416e51d65bd2"
 
   url "https://github.com/blaineam/Blip/releases/download/v#{version}/Blip.dmg"
   name "Blip"
