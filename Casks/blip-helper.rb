@@ -1,6 +1,6 @@
 cask "blip-helper" do
-  version "2.0.13"
-  sha256 "cef00d507f3d5ec2dc5caa6561b6ffb1e1534f8afdf41a30b391ba3e00eea63b"
+  version "2.0.14"
+  sha256 "469839fce9060c2e88126acde04c6aa7299b9c8a62cb0f41216421210e8e8e3c"
 
   url "https://github.com/blaineam/Blip/releases/download/v#{version}/BlipHelper.dmg"
   name "Blip Helper"
